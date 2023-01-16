@@ -1,8 +1,8 @@
 # Sprint Jan 16-17, 2023 
 
-## Group Members 
+**Group Members **
 
-## Agenda 
+**Agenda**
 1. Documentation Brainstorm 
 - what documentation would be helpful? 
 - what videos would be helpful? 
