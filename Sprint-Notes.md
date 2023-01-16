@@ -1,6 +1,6 @@
 # Sprint Jan 16-17, 2023 
 
-**Group Members **
+**Group Members**
 
 **Agenda**
 1. Documentation Brainstorm 
