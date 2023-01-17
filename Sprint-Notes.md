@@ -1,11 +1,11 @@
 # EMEA Sprint Jan 16-17, 2023 
 
 **Group Members**
-Sharm Das
-Michael (Mike) Goldberg
-Emma Stewart 
-Lu Zhou
-Andrew Scullion
+* Sharm Das
+* Michael (Mike) Goldberg
+* Emma Stewart 
+* Lu Zhou
+* Andrew Scullion
 
 **Agenda**
 1. Documentation Brainstorm 
