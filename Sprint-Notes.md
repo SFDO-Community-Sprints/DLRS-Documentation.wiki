@@ -3,9 +3,9 @@
 **Group Members**
 Sharm Das
 Michael (Mike) Goldberg
-Emma S
-Lu 
-
+Emma Stewart 
+Lu Zhou
+Andrew Scullion
 
 **Agenda**
 1. Documentation Brainstorm 
