@@ -1,6 +1,11 @@
 # EMEA Sprint Jan 16-17, 2023 
 
 **Group Members**
+Sharm Das
+Michael (Mike) Goldberg
+Emma S
+Lu 
+
 
 **Agenda**
 1. Documentation Brainstorm 
